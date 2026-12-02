@@ -6801,7 +6801,7 @@ sdns://AgUAAAAAAAAADDE3OC4xMDUuMTYuNqCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1Od
 
 a free, uncensored, privacy-respecting public dns resolver.
 no filtering. no bullshit.
-fully hosted in Gravelines, FR. gdpr-compliant. https://ledns.eu/
+fully hosted in Gravelines, FR. https://ledns.eu/
 
 sdns://AgUAAAAAAAAACzUxLjc1Ljk2LjgyoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuCGxlZG5zLmV1Ci9kbnMtcXVlcnk
 
@@ -6810,7 +6810,7 @@ sdns://AgUAAAAAAAAACzUxLjc1Ljk2LjgyoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50o
 
 a free, uncensored, privacy-respecting public dns resolver.
 no filtering. no bullshit.
-fully hosted in Limburg, DE. gdpr-compliant. https://ledns.eu/
+fully hosted in Limburg, DE. https://ledns.eu/
 
 sdns://AgUAAAAAAAAACzUxLjg5Ljk1LjMzoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuCGxlZG5zLmV1Ci9kbnMtcXVlcnk
 
@@ -6819,7 +6819,7 @@ sdns://AgUAAAAAAAAACzUxLjg5Ljk1LjMzoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50o
 
 a free, uncensored, privacy-respecting public dns resolver.
 no filtering. no bullshit.
-fully hosted in Warsaw, PL. gdpr-compliant. https://ledns.eu/
+fully hosted in Warsaw, PL. https://ledns.eu/
 
 sdns://AgUAAAAAAAAADjE1MS4xMTUuODAuMTY1oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuCGxlZG5zLmV1Ci9kbnMtcXVlcnk
 
