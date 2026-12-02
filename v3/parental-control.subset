@@ -46,6 +46,8 @@ doh-cleanbrowsing-adult
 doh-cleanbrowsing-family
 dremaxx-family
 dremaxx-family-ipv6
+hostuxdns-family
+hostuxdns-family-ipv6
 mullvad-family-doh
 puredns-family-doh
 puredns-family-doh-ipv6

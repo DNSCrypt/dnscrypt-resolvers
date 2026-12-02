@@ -290,6 +290,24 @@ Operated by Yannick Dreher. Homepage: https://dremaxx.de/en/dns-resolvers
 sdns://AgMAAAAAAAAAFVsyYTBjOjlhNDA6ZTEwMDo6ZjUzXaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhZmYW1pbHkuZG5zLmRyZW1heHguY29tCi9kbnMtcXVlcnk
 
 
+## hostuxdns-family
+
+HostuxDNS Family: Balanced plus adult content and gambling blocking, DNSSEC, no ECS, Luxembourg.
+Same resolvers as hostuxdns, with ad, tracker, adult content and gambling blocklists.
+Operated by Hostux. https://dns.hostux.net/en/profiles.html
+
+sdns://AgEAAAAAAAAADjQ2LjIyNi4xMDguMTczoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy5ob3N0dXgubmV0By9mYW1pbHk
+
+
+## hostuxdns-family-ipv6
+
+HostuxDNS Family: Balanced plus adult content and gambling blocking, DNSSEC, no ECS, Luxembourg (IPv6).
+Same resolvers as hostuxdns, with ad, tracker, adult content and gambling blocklists.
+Operated by Hostux. https://dns.hostux.net/en/profiles.html
+
+sdns://AgEAAAAAAAAAJVsyMDAxOjRiOTg6ZGMyOjQxOjIxNjozZWZmOmZlMjU6ZDBmMF2gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQHL2ZhbWlseQ
+
+
 ## mullvad-family-doh
 
 Mullvad family filtering resolver. - Deprecated, will be shot down on 11/02/2026

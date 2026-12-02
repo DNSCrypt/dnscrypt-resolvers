@@ -6662,6 +6662,92 @@ Service operated by Hurricane Electric. Unknown logging policy. https://he.net/
 sdns://AgUAAAAAAAAACzc0LjgyLjQyLjQyoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDG9yZG5zLmhlLm5ldAovZG5zLXF1ZXJ5
 
 
+## hostuxdns
+
+HostuxDNS Standard: DoH resolver without filtering, DNSSEC, no ECS, Luxembourg.
+Free and non-commercial, own recursive resolvers (Unbound), no third-party upstream. Two servers in Luxembourg.
+Supports DoH (HTTP/2 and HTTP/3), DoT and DoQ. DNS queries are never written to disk; client IP addresses are kept in memory for up to 24 hours for abuse protection.
+Operated by Hostux. https://dns.hostux.net
+
+sdns://AgUAAAAAAAAADjQ2LjIyNi4xMDguMTczoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy5ob3N0dXgubmV0Ci9kbnMtcXVlcnk
+sdns://AgUAAAAAAAAADTQ2LjIyNi4xMDkuODKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQKL2Rucy1xdWVyeQ
+
+
+## hostuxdns-ads
+
+HostuxDNS Balanced: blocks ads and common trackers, DNSSEC, no ECS, Luxembourg.
+Same resolvers as hostuxdns, with the OISD Big ad and tracker blocklist.
+Operated by Hostux. https://dns.hostux.net/en/profiles.html
+
+sdns://AgEAAAAAAAAADjQ2LjIyNi4xMDguMTczoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy5ob3N0dXgubmV0BC9hZHM
+sdns://AgEAAAAAAAAADTQ2LjIyNi4xMDkuODKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQEL2Fkcw
+
+
+## hostuxdns-ads-ipv6
+
+HostuxDNS Balanced: blocks ads and common trackers, DNSSEC, no ECS, Luxembourg (IPv6).
+Same resolvers as hostuxdns, with the OISD Big ad and tracker blocklist.
+Operated by Hostux. https://dns.hostux.net/en/profiles.html
+
+sdns://AgEAAAAAAAAAJVsyMDAxOjRiOTg6ZGMyOjQxOjIxNjozZWZmOmZlMjU6ZDBmMF2gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQEL2Fkcw
+sdns://AgEAAAAAAAAAJVsyMDAxOjRiOTg6ZGMyOjQxOjIxNjozZWZmOmZlMTY6MTA4MF2gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQEL2Fkcw
+sdns://AgEAAAAAAAAAJVsyMDAxOjRiOTg6ZGMyOjQxOjIxNjozZWZmOmZlY2U6M2U1NV2gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQEL2Fkcw
+
+
+## hostuxdns-family
+
+HostuxDNS Family: Balanced plus adult content and gambling blocking, DNSSEC, no ECS, Luxembourg.
+Same resolvers as hostuxdns, with ad, tracker, adult content and gambling blocklists.
+Operated by Hostux. https://dns.hostux.net/en/profiles.html
+
+sdns://AgEAAAAAAAAADjQ2LjIyNi4xMDguMTczoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy5ob3N0dXgubmV0By9mYW1pbHk
+sdns://AgEAAAAAAAAADTQ2LjIyNi4xMDkuODKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQHL2ZhbWlseQ
+
+
+## hostuxdns-family-ipv6
+
+HostuxDNS Family: Balanced plus adult content and gambling blocking, DNSSEC, no ECS, Luxembourg (IPv6).
+Same resolvers as hostuxdns, with ad, tracker, adult content and gambling blocklists.
+Operated by Hostux. https://dns.hostux.net/en/profiles.html
+
+sdns://AgEAAAAAAAAAJVsyMDAxOjRiOTg6ZGMyOjQxOjIxNjozZWZmOmZlMjU6ZDBmMF2gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQHL2ZhbWlseQ
+sdns://AgEAAAAAAAAAJVsyMDAxOjRiOTg6ZGMyOjQxOjIxNjozZWZmOmZlMTY6MTA4MF2gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQHL2ZhbWlseQ
+sdns://AgEAAAAAAAAAJVsyMDAxOjRiOTg6ZGMyOjQxOjIxNjozZWZmOmZlY2U6M2U1NV2gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQHL2ZhbWlseQ
+
+
+## hostuxdns-ipv6
+
+HostuxDNS Standard: DoH resolver without filtering, DNSSEC, no ECS, Luxembourg (IPv6).
+Free and non-commercial, own recursive resolvers (Unbound), no third-party upstream. Two servers in Luxembourg.
+Supports DoH (HTTP/2 and HTTP/3), DoT and DoQ. DNS queries are never written to disk; client IP addresses are kept in memory for up to 24 hours for abuse protection.
+Operated by Hostux. https://dns.hostux.net
+
+sdns://AgUAAAAAAAAAJVsyMDAxOjRiOTg6ZGMyOjQxOjIxNjozZWZmOmZlMjU6ZDBmMF2gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQKL2Rucy1xdWVyeQ
+sdns://AgUAAAAAAAAAJVsyMDAxOjRiOTg6ZGMyOjQxOjIxNjozZWZmOmZlMTY6MTA4MF2gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQKL2Rucy1xdWVyeQ
+sdns://AgUAAAAAAAAAJVsyMDAxOjRiOTg6ZGMyOjQxOjIxNjozZWZmOmZlY2U6M2U1NV2gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQKL2Rucy1xdWVyeQ
+
+
+## hostuxdns-strict
+
+HostuxDNS Strict: Balanced plus extended tracking and threat blocking, DNSSEC, no ECS, Luxembourg.
+Same resolvers as hostuxdns, with ad, tracker, extended tracking, phishing and malware blocklists.
+Operated by Hostux. https://dns.hostux.net/en/profiles.html
+
+sdns://AgEAAAAAAAAADjQ2LjIyNi4xMDguMTczoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy5ob3N0dXgubmV0By9zdHJpY3Q
+sdns://AgEAAAAAAAAADTQ2LjIyNi4xMDkuODKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQHL3N0cmljdA
+
+
+## hostuxdns-strict-ipv6
+
+HostuxDNS Strict: Balanced plus extended tracking and threat blocking, DNSSEC, no ECS, Luxembourg (IPv6).
+Same resolvers as hostuxdns, with ad, tracker, extended tracking, phishing and malware blocklists.
+Operated by Hostux. https://dns.hostux.net/en/profiles.html
+
+sdns://AgEAAAAAAAAAJVsyMDAxOjRiOTg6ZGMyOjQxOjIxNjozZWZmOmZlMjU6ZDBmMF2gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQHL3N0cmljdA
+sdns://AgEAAAAAAAAAJVsyMDAxOjRiOTg6ZGMyOjQxOjIxNjozZWZmOmZlMTY6MTA4MF2gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQHL3N0cmljdA
+sdns://AgEAAAAAAAAAJVsyMDAxOjRiOTg6ZGMyOjQxOjIxNjozZWZmOmZlY2U6M2U1NV2gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQHL3N0cmljdA
+
+
 ## iadns
 
 Provided by a personal, independently-run encrypted DNS resolver network (IaDNS) with ad/tracker blocking, DNSSEC validation, and no query-log retention. Nodes geo-routed across the United States (New York metro + Los Angeles).
