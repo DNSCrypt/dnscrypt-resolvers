@@ -1460,8 +1460,8 @@ sdns://AgcAAAAAAAAACzQ1LjExLjQ1LjExoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50o
 
 ## dnslow
 
- Encrypted DNS service with integrated ad-blocking and protection against a wide range of online threats, 
-including malicious domains, phishing sites, malware, ransomware, botnets, and high-risk newly registered domains (NRDs). 
+DNS service with integrated ad-blocking and protection against a wide range of online threats, 
+including malicious domains, phishing sites, malware, ransomware, botnets, and high-risk newly registered domains (NRDs).
 Designed with a focus on user privacy and security.
 https://dnslow.me/
 
