@@ -270,6 +270,15 @@ sdns://AgAAAAAAAAAADlsyNDAwOjMyMDA6OjFdIJjj1eU2rylYzS9_FPcE70onbSXjPNZfLmX15PJyf
 sdns://AgAAAAAAAAAAE1syNDAwOjMyMDA6YmFiYTo6MV0gmOPV5TavKVjNL38U9wTvSidtJeM81l8uZfXk8nJ8EzAJMjIzLjUuNS41Ci9kbnMtcXVlcnk
 
 
+## aquilenet
+
+Public DNS recursive resolver service provided by Aquilenet, a non profit DIY ISP in France, member and cofounder of FFDN (https://www.ffdn.org/)
+This service is also available in DoH and DoT.
+https://dns.aquilenet.fr/
+
+sdns://AgcAAAAAAAAACzQ1LjY3LjgxLjIzoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEGRucy5hcXVpbGVuZXQuZnIKL2Rucy1xdWVyeQ
+
+
 ## artikel10-doh-ipv4
 
 Artikel10 no-log resolver.
@@ -1447,6 +1456,16 @@ Operated by xTom. No logs, no filtering, supports DNSSEC. Homepage: https://dns.
 
 sdns://AgcAAAAAAAAADzE4NS4yMjIuMjIyLjIyMqCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg8xODUuMjIyLjIyMi4yMjIKL2Rucy1xdWVyeQ
 sdns://AgcAAAAAAAAACzQ1LjExLjQ1LjExoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuCzQ1LjExLjQ1LjExCi9kbnMtcXVlcnk
+
+
+## dnslow
+
+ Encrypted DNS service with integrated ad-blocking and protection against a wide range of online threats, 
+including malicious domains, phishing sites, malware, ransomware, botnets, and high-risk newly registered domains (NRDs). 
+Designed with a focus on user privacy and security.
+https://dnslow.me/
+
+sdns://AgEAAAAAAAAADTUyLjI0Ni4xODIuNTCgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4JZG5zbG93Lm1lCi9kbnMtcXVlcnk
 
 
 ## dns4all-ipv4
@@ -7043,6 +7062,15 @@ Njalla public resolver in Sweden.
 Operated by Njalla. Non-logging. https://njal.la
 
 sdns://AgYAAAAAAAAADDk1LjIxNS4xOS41M6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgtkbnMubmphbC5sYQovZG5zLXF1ZXJ5
+
+
+## null31
+
+Public DNS by @null31
+DNSSEC with recursion with no upstream servers, uncensored, filter ads and telemetry using the default list from AdGuardHome, no logging.
+https://ibuki.cgnat.net/
+
+sdns://AgMAAAAAAAAADjE0NC4yMi4yNDcuMjE5oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuD2lidWtpLmNnbmF0Lm5ldAovZG5zLXF1ZXJ5
 
 
 ## nwps.fi
