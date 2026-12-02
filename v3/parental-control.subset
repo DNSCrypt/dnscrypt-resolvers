@@ -35,13 +35,11 @@ cleanbrowsing-family-doh
 cleanbrowsing-family-ipv6
 cloudflare-family
 cloudflare-family-ipv6
-dns0-kids
 dnsforfamily
 dnsforfamily-doh
 dnsforfamily-doh-no-safe-search
 dnsforfamily-no-safe-search
 dnsforfamily-v6
-dnswarden-adult-doh
 doh-cleanbrowsing-adult
 doh-cleanbrowsing-family
 dremaxx-family
@@ -49,7 +47,4 @@ dremaxx-family-ipv6
 hostuxdns-family
 hostuxdns-family-ipv6
 mullvad-family-doh
-puredns-family-doh
-puredns-family-doh-ipv6
-safesurfer
 sfw.scaleway-fr
