@@ -6809,7 +6809,7 @@ sdns://AgYAAAAAAAAAEVsyMDAxOjY3YzoyOGE0OjpdoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImu
 What We Pledge - Not a policy. A promise - Zero Logs, No Deals, No Upstream Tracking
 https://www.unrulycitizen.com/index.html#dns
 
-sdns://AgcAAAAAAAAADTE0MC44Mi40MS4yNDOgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4Vd3d3LnVucnVseWNpdGl6ZW4uY29tCi9kbnMtcXVlcnk
+sdns://AgcAAAAAAAAADTE0MC44Mi40MS4yNDOgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4beHl6MDEtc3J2LnVucnVseWNpdGl6ZW4uY29tCi9kbnMtcXVlcnk
 
 
 ## wikimedia
