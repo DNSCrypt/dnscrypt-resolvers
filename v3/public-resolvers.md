@@ -6804,6 +6804,14 @@ IPv6 endpoint. Also known as censurfridns. Run by Thomas Steen Rasmussen. No log
 sdns://AgYAAAAAAAAAEVsyMDAxOjY3YzoyOGE0OjpdoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuGWFueWNhc3QudW5jZW5zb3JlZGRucy5vcmcKL2Rucy1xdWVyeQ
 
 
+## unruly-citizen
+
+What We Pledge - Not a policy. A promise - Zero Logs, No Deals, No Upstream Tracking
+https://www.unrulycitizen.com/index.html#dns
+
+sdns://AgcAAAAAAAAADTE0MC44Mi40MS4yNDOgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4Vd3d3LnVucnVseWNpdGl6ZW4uY29tCi9kbnMtcXVlcnk
+
+
 ## wikimedia
 
 Wikimedia DNS resolver.
