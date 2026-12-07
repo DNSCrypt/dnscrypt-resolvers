@@ -11,8 +11,9 @@ INCOMPATIBLE_WITH_LEGACY_VERSIONS = ["cira-family", "cira-private", "cira-protec
 CURRENT_DIR = "v3"
 LEGACY_DIR = "v2"
 HISTORIC_DIR = "v1"
+MINISIGN_KEY_BASE = ".minisign/minisign-resolvers"
 MINISIGN_PK = "RWQf6LRCGA9i53mlYecO4IzT51TGPpvWucNSCh1CBM0QTaLn73Y7GFO3"
-
+MINISIGN2_PK = "U0zhu61xblqoK2a1r2tjANyXlfw0R8D1n7ab3K3QIEjwnLgO2rvlBDCh"
 
 class Entry:
     name = None
@@ -249,6 +250,9 @@ If you want to contribute changes to a resolvers list, only edit files from the 
             subprocess.run(
                 ["minisign", "-V", "-P", MINISIGN_PK, "-m", path], check=True
             )
+            subprocess.run(
+                ["minisign", "-V", "-P", MINISIGN2_PK, "-m", path], check=True
+            )
         except subprocess.CalledProcessError:
             signatures_to_update.append(path)
 
@@ -259,4 +263,8 @@ for md_path in glob(CURRENT_DIR + "/*.md"):
     process(md_path, signatures_to_update)
 
 if signatures_to_update:
+    key_base = os.path.join(os.environ["HOME"], MINISIGN_KEY_BASE)
     subprocess.run(["minisign", "-Slm", *signatures_to_update])
+    subprocess.run(
+        ["minisign", "-s", key_base + ".key", "-p", key_base + ".pub", "-Sm", *signatures_to_update]
+    )
