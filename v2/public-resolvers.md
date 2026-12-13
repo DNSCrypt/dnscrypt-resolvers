@@ -1232,7 +1232,7 @@ sdns://AQcAAAAAAAAAFVsyYTAyOjU3NDA6MjQ6NDU6OjUzXSAxM3KtWVYywkFrhy8Jj4Ub3bllKExsv
 DCT Berlin resolver.
 IPv4-only. Non-logging, non-filtering, DNSSEC-validating. Berlin, Germany.
 
-sdns://AQcAAAAAAAAADzE5NC4xNjQuMTk0LjIxNiACT6z2dYj94msaKqctjIpBaeDHG2JVOfPTqDH_0KzZkBYyLmRuc2NyeXB0LWNlcnQuZGN0LWRl
+sdns://AQcAAAAAAAAADzE5NC4xNjQuMTk0LjIxNiAfQhGkFrY15O9E2XGiO1u-91RTRHk9ytv2L_uA1Dp_ghYyLmRuc2NyeXB0LWNlcnQuZGN0LWRl
 
 
 ## dct-de2
@@ -1240,7 +1240,7 @@ sdns://AQcAAAAAAAAADzE5NC4xNjQuMTk0LjIxNiACT6z2dYj94msaKqctjIpBaeDHG2JVOfPTqDH_0
 DCT Karlsruhe resolver.
 IPv4-only. Non-logging, non-filtering, DNSSEC-validating. Karlsruhe, Germany.
 
-sdns://AQcAAAAAAAAAETgyLjE2NS42MS41Mjo1MzUzIK8y9dKpNBKXneNlbwmpHZZBUvqfBXnojiW6Gdtp8p7PFzIuZG5zY3J5cHQtY2VydC5kY3QtZGUy
+sdns://AQcAAAAAAAAAETgyLjE2NS42MS41Mjo1MzUzIPxDPJj70mgBS8DhVtAFPze4Jf8VlI1CkgfsHTh4U4tCFzIuZG5zY3J5cHQtY2VydC5kY3QtZGUy
 
 
 ## dct-fr
@@ -1248,7 +1248,7 @@ sdns://AQcAAAAAAAAAETgyLjE2NS42MS41Mjo1MzUzIK8y9dKpNBKXneNlbwmpHZZBUvqfBXnojiW6G
 DCT Paris resolver.
 IPv4-only. Non-logging, non-filtering, DNSSEC-validating. Paris, France.
 
-sdns://AQcAAAAAAAAADTQ1LjE0Ny45OC4yMjMgxrLxuUBUIK0uhJptc75BSbkhou5kHDMi2p4AHf0zHgMWMi5kbnNjcnlwdC1jZXJ0LmRjdC1mcg
+sdns://AQcAAAAAAAAADTQ1LjE0Ny45OC4yMjMgxbJmqYJVile5avHVCEeYoilDedtG0jA9F5SZsPLmjxUWMi5kbnNjcnlwdC1jZXJ0LmRjdC1mcg
 
 
 ## deffer-dns.au
