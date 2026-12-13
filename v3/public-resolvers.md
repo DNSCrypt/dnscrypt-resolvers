@@ -6017,6 +6017,33 @@ Operated by Internet Initiative Japan in Tokyo. Blocks child pornography. https:
 sdns://AgEAAAAAAAAACjEwMy4yLjU3LjWgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4RcHVibGljLmRucy5paWouanAKL2Rucy1xdWVyeQ
 
 
+## keke
+
+Keke OpenNIC DNSCrypt non-logging, non-filtering, DNSSEC-validating resolver in Germany (dns.kekew.info), run by non-German with heart in the North.
+
+sdns://AQcAAAAAAAAAETgwLjE1Mi4yMDMuMTM0OjU0IOTAQIJVkpz3jedRqQJNBHZl7DMrmCHBi8oJdkozphPRGjIuZG5zY3J5cHQtY2VydC5rZWtldy5pbmZv
+sdns://AQcAAAAAAAAAETgwLjE1My4xNDYuMTA1OjU0ILn-WQh_RvA2KaOvrbnN79TrNx63FhUaMvSDeJpxVXHJGjIuZG5zY3J5cHQtY2VydC5rZWtldy5pbmZv
+sdns://AQcAAAAAAAAAEDIxNy45MS4xNzkuNzI6NTQguf5ZCH9G8DYpo6-tuc3v1Os3HrcWFRoy9IN4mnFVcckaMi5kbnNjcnlwdC1jZXJ0Lmtla2V3LmluZm8
+
+
+## keke-info-doh
+
+Keke OpenNIC DoH2/DoH3 non-logging, non-filtering, DNSSEC-validating resolver in Germany (https://doh.kekew.info/dns-query), run by non-German with heart in the North.
+
+sdns://AgcAAAAAAAAADTIxNy45MS4xNzkuNzIADmRvaC5rZWtldy5pbmZvCi9kbnMtcXVlcnk
+sdns://AgcAAAAAAAAADjgwLjE1My4xNDYuMTA1AA5kb2gua2VrZXcuaW5mbwovZG5zLXF1ZXJ5
+sdns://AgcAAAAAAAAADjgwLjE1Mi4yMDMuMTM0AA5kb2gua2VrZXcuaW5mbwovZG5zLXF1ZXJ5
+
+
+## keke-racing-doh
+
+Keke OpenNIC DoH2/DoH3 non-logging, non-filtering, DNSSEC-validating resolver in Germany (https://doh.kekew.racing/dns-query), run by non-German with heart in the North.
+
+sdns://AgcAAAAAAAAADTIxNy45MS4xNzkuNzIAEGRvaC5rZWtldy5yYWNpbmcKL2Rucy1xdWVyeQ
+sdns://AgcAAAAAAAAADjgwLjE1My4xNDYuMTA1ABBkb2gua2VrZXcucmFjaW5nCi9kbnMtcXVlcnk
+sdns://AgcAAAAAAAAADjgwLjE1Mi4yMDMuMTM0ABBkb2gua2VrZXcucmFjaW5nCi9kbnMtcXVlcnk
+
+
 ## ksol.io-ns2-dnscrypt-ipv4
 
 ksol.io ns2 resolver in Hungary.
