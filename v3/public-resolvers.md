@@ -6021,9 +6021,9 @@ sdns://AgEAAAAAAAAACjEwMy4yLjU3LjWgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgN
 
 Keke OpenNIC DoH2/DoH3 non-logging, non-filtering, DNSSEC-validating resolver in Germany (https://doh.kekew.info/dns-query), run by non-German with heart in the North.
 
-sdns://AgcAAAAAAAAADTIxNy45MS4xNzkuNzIc8aF-5uXtWexhbGPvGsCv8BIDK4sr0xsH9OsfiQ5kb2gua2VrZXcuaW5mbwovZG5zLXF1ZXJ5
-sdns://AgcAAAAAAAAADjgwLjE1My4xNDYuMTA1HPGhfubl7VnsYWxj7xrAr_ASAyuLK9MbB_TrH4kOZG9oLmtla2V3LmluZm8KL2Rucy1xdWVyeQ
-sdns://AgcAAAAAAAAADjgwLjE1Mi4yMDMuMTM0HPGhfubl7VnsYWxj7xrAr_ASAyuLK9MbB_TrH4kOZG9oLmtla2V3LmluZm8KL2Rucy1xdWVyeQ
+sdns://AgcAAAAAAAAADTIxNy45MS4xNzkuNzIgH6F_zmww7W8N7EsGrPQabIxP8DICJ1srLSFodE2x95gOZG9oLmtla2V3LmluZm8KL2Rucy1xdWVyeQ
+sdns://AgcAAAAAAAAADjgwLjE1My4xNDYuMTA1IB-hf85sMO1vDexLBqz0GmyMT_AyAidbKy0haHRNsfeYDmRvaC5rZWtldy5pbmZvCi9kbnMtcXVlcnk
+sdns://AgcAAAAAAAAADjgwLjE1Mi4yMDMuMTM0IB-hf85sMO1vDexLBqz0GmyMT_AyAidbKy0haHRNsfeYDmRvaC5rZWtldy5pbmZvCi9kbnMtcXVlcnk
 
 
 ## ksol.io-ns2-dnscrypt-ipv4
