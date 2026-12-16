@@ -788,24 +788,6 @@ https://www.dnscry.pt
 sdns://gRxbMmEwNjoxMjgwOmJlZTE6Mjo6ZWUxMjoyMDhd
 
 
-## dnscry.pt-anon-bengaluru-ipv4
-
-dnscry.pt Bengaluru relay.
-IPv4 endpoint. Operated by dnscry.pt.
-https://www.dnscry.pt
-
-sdns://gQ8xNjAuMTkxLjE4Mi4yMTY
-
-
-## dnscry.pt-anon-bengaluru-ipv6
-
-dnscry.pt Bengaluru relay.
-IPv6 endpoint. Operated by dnscry.pt.
-https://www.dnscry.pt
-
-sdns://gRZbMjQwMTpkNGUwOjE6ZjdmZDo6NTNd
-
-
 ## dnscry.pt-anon-bratislava-ipv4
 
 dnscry.pt Bratislava relay.
@@ -1094,6 +1076,15 @@ https://www.dnscry.pt
 sdns://gRpbMmEwZjo2Mjg0OjQzMDA6MTAxOjoxMmE1XQ
 
 
+## dnscry.pt-anon-dusseldorf02-ipv4
+
+dnscry.pt Düsseldorf 02 relay.
+IPv4 endpoint. Operated by dnscry.pt.
+https://www.dnscry.pt
+
+sdns://gQ0zNy4xMTQuNTguMTE1
+
+
 ## dnscry.pt-anon-dusseldorf02-ipv6
 
 dnscry.pt Düsseldorf 02 relay.
@@ -1191,24 +1182,6 @@ IPv6 endpoint. Operated by dnscry.pt.
 https://www.dnscry.pt
 
 sdns://gRhbMjYwMjpmZWQyOjcxOTg6N2FmMTo6MV0
-
-
-## dnscry.pt-anon-hafnarfjordur-ipv4
-
-dnscry.pt Hafnarfjordur relay.
-IPv4 endpoint. Operated by dnscry.pt.
-https://www.dnscry.pt
-
-sdns://gQ4xOTIuNzEuMjE4LjEyMQ
-
-
-## dnscry.pt-anon-hafnarfjordur-ipv6
-
-dnscry.pt Hafnarfjordur relay.
-IPv6 endpoint. Operated by dnscry.pt.
-https://www.dnscry.pt
-
-sdns://gRZbMmEwMzpmODA6MzU0OjM2YTE6OjFd
 
 
 ## dnscry.pt-anon-halifax-ipv4
@@ -1427,6 +1400,15 @@ https://www.dnscry.pt
 sdns://gRpbMmExMjplMzQyOjMwMDo6ZGFjYTo2M2VhXQ
 
 
+## dnscry.pt-anon-jacksonville-ipv4
+
+dnscry.pt Jacksonville relay.
+IPv4 endpoint. Operated by dnscry.pt.
+https://www.dnscry.pt
+
+sdns://gQ8xMDQuMjI1LjEyOS4xMDY
+
+
 ## dnscry.pt-anon-jacksonville-ipv6
 
 dnscry.pt Jacksonville relay.
@@ -1434,15 +1416,6 @@ IPv6 endpoint. Operated by dnscry.pt.
 https://www.dnscry.pt
 
 sdns://gRhbMjYwNzphNjgwOjQ6ZjAwMzo6ZWMzMl0
-
-
-## dnscry.pt-anon-jakarta-ipv6
-
-dnscry.pt Jakarta relay.
-IPv6 endpoint. Operated by dnscry.pt.
-https://www.dnscry.pt
-
-sdns://gR5bMjQwNzo2YWMwOjM6NToxMjM0OjQzMjE6ODk6MV0
 
 
 ## dnscry.pt-anon-johannesburg-ipv4
@@ -2199,6 +2172,24 @@ IPv6 endpoint. Operated by dnscry.pt.
 https://www.dnscry.pt
 
 sdns://gRhbMjQwMjo3MzQwOjUwMDA6NjIwMDo6YV0
+
+
+## dnscry.pt-anon-taipeh-ipv4
+
+dnscry.pt Taipeh relay.
+IPv4 endpoint. Operated by dnscry.pt.
+https://www.dnscry.pt
+
+sdns://gQ8xMDMuMTMxLjE4OS4xOTE
+
+
+## dnscry.pt-anon-taipeh-ipv6
+
+dnscry.pt Taipeh relay.
+IPv6 endpoint. Operated by dnscry.pt.
+https://www.dnscry.pt
+
+sdns://gRpbMjQwMzpjZmMwOjEwMDQ6OmI1Yjo0N2ZmXQ
 
 
 ## dnscry.pt-anon-tallinn-ipv4

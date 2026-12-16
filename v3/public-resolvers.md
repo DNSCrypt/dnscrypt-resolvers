@@ -252,8 +252,8 @@ IPv6 endpoint. Operated by Alibaba Cloud for mainland China, with domestic, Hong
 Homepage: https://alidns.com
 Warning: GFW filtering rules are applied by this resolver.
 
-sdns://AgAAAAAAAAAADlsyNDAwOjMyMDA6OjFdIJjj1eU2rylYzS9_FPcE70onbSXjPNZfLmX15PJyfBMwCTIyMy41LjUuNQovZG5zLXF1ZXJ5
-sdns://AgAAAAAAAAAAE1syNDAwOjMyMDA6YmFiYTo6MV0gmOPV5TavKVjNL38U9wTvSidtJeM81l8uZfXk8nJ8EzAJMjIzLjUuNS41Ci9kbnMtcXVlcnk
+sdns://AgAAAAAAAAAADlsyNDAwOjMyMDA6OjFdIK2gmVkZ_NvlkqaeKhhaV0GRs7d6zhoWaxhUOWlbnCW2CTIyMy41LjUuNQovZG5zLXF1ZXJ5
+sdns://AgAAAAAAAAAAE1syNDAwOjMyMDA6YmFiYTo6MV0graCZWRn82-WSpp4qGFpXQZGzt3rOGhZrGFQ5aVucJbYJMjIzLjUuNS41Ci9kbnMtcXVlcnk
 
 
 ## artikel10-doh-ipv4
@@ -419,7 +419,7 @@ Warning: Doesn't work any more in some countries such as France and Portugal.
 Warning: modifies your queries to include a copy of your network
 address when forwarding them to a selection of companies and organizations.
 
-sdns://AgAAAAAAAAAADDE0Ni4xMTIuNDEuMiCYZO337qhZZ1J0sPrfvSaTZamrnrp3PahnSUxalKQ33w9kb2gub3BlbmRucy5jb20KL2Rucy1xdWVyeQ
+sdns://AgAAAAAAAAAADDE0Ni4xMTIuNDEuMiAc_4mM1q9uKDHzWjcNGq5WaqHdylkRUNRr1uayRZBpdg9kb2gub3BlbmRucy5jb20KL2Rucy1xdWVyeQ
 
 
 ## cisco-familyshield
@@ -474,7 +474,7 @@ Warning: Doesn't work any more in some countries such as France and Portugal.
 Warning: modifies your queries to include a copy of your network
 address when forwarding them to a selection of companies and organizations.
 
-sdns://AgAAAAAAAAAAEFsyNjIwOjExOTpmYzo6Ml0gmGTt9-6oWWdSdLD6370mk2Wpq566dz2oZ0lMWpSkN98PZG9oLm9wZW5kbnMuY29tCi9kbnMtcXVlcnk
+sdns://AgAAAAAAAAAAEFsyNjIwOjExOTpmYzo6Ml0gHP-JjNavbigx81o3DRquVmqh3cpZEVDUa9bmskWQaXYPZG9oLm9wZW5kbnMuY29tCi9kbnMtcXVlcnk
 
 
 ## cisco-sandbox
@@ -1633,26 +1633,6 @@ https://www.dnscry.pt
 sdns://AQcAAAAAAAAAHFsyYTA2OjEyODA6YmVlMToyOjplZTEyOjIwOF0gFZBlBK4zOYv9gA2x2vbrAU4eYkJgS0DY_YkjrDX7R7MZMi5kbnNjcnlwdC1jZXJ0LmRuc2NyeS5wdA
 
 
-## dnscry.pt-bengaluru-ipv4
-
-dnscry.pt Bengaluru resolver.
-IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation.
-All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays.
-https://www.dnscry.pt
-
-sdns://AQcAAAAAAAAADzE2MC4xOTEuMTgyLjIxNiDM3lhIXzCtFbHampFM4K_NDUnKalgxd72L-5ye1X4qExkyLmRuc2NyeXB0LWNlcnQuZG5zY3J5LnB0
-
-
-## dnscry.pt-bengaluru-ipv6
-
-dnscry.pt Bengaluru resolver.
-IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation.
-All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays.
-https://www.dnscry.pt
-
-sdns://AQcAAAAAAAAAFlsyNDAxOmQ0ZTA6MTpmN2ZkOjo1M10gzN5YSF8wrRWx2pqRTOCvzQ1JympYMXe9i_ucntV-KhMZMi5kbnNjcnlwdC1jZXJ0LmRuc2NyeS5wdA
-
-
 ## dnscry.pt-bratislava-ipv4
 
 dnscry.pt Bratislava resolver.
@@ -2075,24 +2055,6 @@ IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, b
 https://www.dnscry.pt
 
 sdns://AgcAAAAAAAAAHFsyYTA2OjEyODA6YmVlMToyOjplZTEyOjIwOF2gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4PYWtsMDEuZG5zY3J5LnB0Ci9kbnMtcXVlcnk
-
-
-## dnscry.pt-doh-bengaluru-ipv4
-
-dnscry.pt Bengaluru DoH resolver.
-IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation.
-https://www.dnscry.pt
-
-sdns://AgcAAAAAAAAADzE2MC4xOTEuMTgyLjIxNqCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg9ibHIwMS5kbnNjcnkucHQKL2Rucy1xdWVyeQ
-
-
-## dnscry.pt-doh-bengaluru-ipv6
-
-dnscry.pt Bengaluru DoH resolver.
-IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation.
-https://www.dnscry.pt
-
-sdns://AgcAAAAAAAAAFlsyNDAxOmQ0ZTA6MTpmN2ZkOjo1M12gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4PYmxyMDEuZG5zY3J5LnB0Ci9kbnMtcXVlcnk
 
 
 ## dnscry.pt-doh-bratislava-ipv4
@@ -2525,24 +2487,6 @@ https://www.dnscry.pt
 sdns://AgcAAAAAAAAAE1syNjAyOmY5NjQ6MToyNDo6YV2gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4PZ3JyMDEuZG5zY3J5LnB0Ci9kbnMtcXVlcnk
 
 
-## dnscry.pt-doh-hafnarfjordur-ipv4
-
-dnscry.pt Hafnarfjordur DoH resolver.
-IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation.
-https://www.dnscry.pt
-
-sdns://AgcAAAAAAAAADjE5Mi43MS4yMTguMTIxoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuD2hhZjAxLmRuc2NyeS5wdAovZG5zLXF1ZXJ5
-
-
-## dnscry.pt-doh-hafnarfjordur-ipv6
-
-dnscry.pt Hafnarfjordur DoH resolver.
-IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation.
-https://www.dnscry.pt
-
-sdns://AgcAAAAAAAAAFlsyYTAzOmY4MDozNTQ6MzZhMTo6MV2gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4PaGFmMDEuZG5zY3J5LnB0Ci9kbnMtcXVlcnk
-
-
 ## dnscry.pt-doh-halifax-ipv4
 
 dnscry.pt Halifax DoH resolver.
@@ -2793,24 +2737,6 @@ IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, b
 https://www.dnscry.pt
 
 sdns://AgcAAAAAAAAAGFsyNjA3OmE2ODA6NDpmMDAzOjplYzMyXaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg9qYXgwMS5kbnNjcnkucHQKL2Rucy1xdWVyeQ
-
-
-## dnscry.pt-doh-jakarta-ipv4
-
-dnscry.pt Jakarta DoH resolver.
-IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation.
-https://www.dnscry.pt
-
-sdns://AgcAAAAAAAAADjE1MS4yNDMuMjIyLjk0oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuD2prdDAxLmRuc2NyeS5wdAovZG5zLXF1ZXJ5
-
-
-## dnscry.pt-doh-jakarta-ipv6
-
-dnscry.pt Jakarta DoH resolver.
-IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation.
-https://www.dnscry.pt
-
-sdns://AgcAAAAAAAAAHlsyNDA3OjZhYzA6Mzo1OjEyMzQ6NDMyMTo4OToxXaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg9qa3QwMS5kbnNjcnkucHQKL2Rucy1xdWVyeQ
 
 
 ## dnscry.pt-doh-johannesburg-ipv4
@@ -3604,6 +3530,24 @@ https://www.dnscry.pt
 sdns://AgcAAAAAAAAAGFsyNDAyOjczNDA6NTAwMDo2MjAwOjphXaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg9zeWQwMi5kbnNjcnkucHQKL2Rucy1xdWVyeQ
 
 
+## dnscry.pt-doh-taipeh-ipv4
+
+dnscry.pt Taipeh DoH resolver.
+IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation.
+https://www.dnscry.pt
+
+sdns://AgcAAAAAAAAADzEwMy4xMzEuMTg5LjE5MaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg90cGUwMS5kbnNjcnkucHQKL2Rucy1xdWVyeQ
+
+
+## dnscry.pt-doh-taipeh-ipv6
+
+dnscry.pt Taipeh DoH resolver.
+IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation.
+https://www.dnscry.pt
+
+sdns://AgcAAAAAAAAAGlsyNDAzOmNmYzA6MTAwNDo6YjViOjQ3ZmZdoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuD3RwZTAxLmRuc2NyeS5wdAovZG5zLXF1ZXJ5
+
+
 ## dnscry.pt-doh-tallinn-ipv4
 
 dnscry.pt Tallinn DoH resolver.
@@ -4070,26 +4014,6 @@ https://www.dnscry.pt
 sdns://AQcAAAAAAAAAE1syNjAyOmY5NjQ6MToyNDo6YV0ggAa_a1zWeIdMhB9ydfn4SUdN8AnJJMR8coODEGUzg70ZMi5kbnNjcnlwdC1jZXJ0LmRuc2NyeS5wdA
 
 
-## dnscry.pt-hafnarfjordur-ipv4
-
-dnscry.pt Hafnarfjordur resolver.
-IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation.
-All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays.
-https://www.dnscry.pt
-
-sdns://AQcAAAAAAAAADjE5Mi43MS4yMTguMTIxIDvH8Abx1KvD57UbwdFAZO0i7FlRjk9HkQUFyT0k1LbSGTIuZG5zY3J5cHQtY2VydC5kbnNjcnkucHQ
-
-
-## dnscry.pt-hafnarfjordur-ipv6
-
-dnscry.pt Hafnarfjordur resolver.
-IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation.
-All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays.
-https://www.dnscry.pt
-
-sdns://AQcAAAAAAAAAFlsyYTAzOmY4MDozNTQ6MzZhMTo6MV0gO8fwBvHUq8PntRvB0UBk7SLsWVGOT0eRBQXJPSTUttIZMi5kbnNjcnlwdC1jZXJ0LmRuc2NyeS5wdA
-
-
 ## dnscry.pt-halifax-ipv4
 
 dnscry.pt Halifax resolver.
@@ -4338,26 +4262,6 @@ All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays.
 https://www.dnscry.pt
 
 sdns://AQcAAAAAAAAAGFsyNjA3OmE2ODA6NDpmMDAzOjplYzMyXSAKQZEj8OAMOEB3ZaY36Jovz59wKeyFhBAMV6eOK384rhkyLmRuc2NyeXB0LWNlcnQuZG5zY3J5LnB0
-
-
-## dnscry.pt-jakarta-ipv4
-
-dnscry.pt Jakarta resolver.
-IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation.
-All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays.
-https://www.dnscry.pt
-
-sdns://AQcAAAAAAAAADjE1MS4yNDMuMjIyLjk0IMp-kt2QTVeHxfHuzsBm8Y-j_LnTTldhKbHfA61KITsfGTIuZG5zY3J5cHQtY2VydC5kbnNjcnkucHQ
-
-
-## dnscry.pt-jakarta-ipv6
-
-dnscry.pt Jakarta resolver.
-IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation.
-All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays.
-https://www.dnscry.pt
-
-sdns://AQcAAAAAAAAAHlsyNDA3OjZhYzA6Mzo1OjEyMzQ6NDMyMTo4OToxXSDKfpLdkE1Xh8Xx7s7AZvGPo_y5005XYSmx3wOtSiE7HxkyLmRuc2NyeXB0LWNlcnQuZG5zY3J5LnB0
 
 
 ## dnscry.pt-johannesburg-ipv4
@@ -5222,6 +5126,26 @@ All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays.
 https://www.dnscry.pt
 
 sdns://AQcAAAAAAAAAGFsyNDAyOjczNDA6NTAwMDo2MjAwOjphXSB8Pu_fPZItssa47hajz4dhXHBHPjg-K1YwWCnzWC9KNRkyLmRuc2NyeXB0LWNlcnQuZG5zY3J5LnB0
+
+
+## dnscry.pt-taipeh-ipv4
+
+dnscry.pt Taipeh resolver.
+IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation.
+All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays.
+https://www.dnscry.pt
+
+sdns://AQcAAAAAAAAADzEwMy4xMzEuMTg5LjE5MSAl1jOdIay4Ch7r2CgrehwgnU1olQWj8A7t2WAMmoGbMxkyLmRuc2NyeXB0LWNlcnQuZG5zY3J5LnB0
+
+
+## dnscry.pt-taipeh-ipv6
+
+dnscry.pt Taipeh resolver.
+IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation.
+All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays.
+https://www.dnscry.pt
+
+sdns://AQcAAAAAAAAAGlsyNDAzOmNmYzA6MTAwNDo6YjViOjQ3ZmZdICXWM50hrLgKHuvYKCt6HCCdTWiVBaPwDu3ZYAyagZszGTIuZG5zY3J5cHQtY2VydC5kbnNjcnkucHQ
 
 
 ## dnscry.pt-tallinn-ipv4
@@ -6109,126 +6033,6 @@ sdns://AgcAAAAAAAAAE1syNDAyOjQxNjA6MTAwOjo1M12gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kE
 sdns://AgcAAAAAAAAAE1syNDAyOjQxNjA6MTAwOjo1NF2gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4QZG5zLm1va2xhdi5jby5qcAovZG5zLXF1ZXJ5
 
 
-## mullvad-adblock-doh
-
-Mullvad Ads & Trackers resolver. - Deprecated, will be shot down on 11/02/2026
-Available through servers in multiple locations around the world.
-No logging, DNSSEC-capable. Blocks ads and trackers.
-Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/
-
-sdns://AgMAAAAAAAAACzE5NC4yNDIuMi4zoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuF2FkYmxvY2suZG5zLm11bGx2YWQubmV0Ci9kbnMtcXVlcnk
-
-
-## mullvad-adblock-doh-ipv6
-
-Mullvad Ads & Trackers resolver. - Deprecated, will be shot down on 11/02/2026
-Available through servers in multiple locations around the world.
-IPv6 endpoint. No logging, DNSSEC-capable. Blocks ads and trackers.
-Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/
-
-sdns://AgMAAAAAAAAADlsyYTA3OmUzNDA6OjNdoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuF2FkYmxvY2suZG5zLm11bGx2YWQubmV0Ci9kbnMtcXVlcnk
-
-
-## mullvad-all-doh
-
-Mullvad all-filter resolver. - Deprecated, will be shot down on 11/02/2026
-Available through servers in multiple locations around the world.
-No logging, DNSSEC-capable. Blocks ads, trackers, malware, adult content, gambling and social media.
-Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/
-
-sdns://AgMAAAAAAAAACzE5NC4yNDIuMi45oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuE2FsbC5kbnMubXVsbHZhZC5uZXQKL2Rucy1xdWVyeQ
-
-
-## mullvad-all-doh-ipv6
-
-Mullvad all-filter resolver. - Deprecated, will be shot down on 11/02/2026
-Available through servers in multiple locations around the world.
-IPv6 endpoint. No logging, DNSSEC-capable. Blocks ads, trackers, malware, adult content, gambling and social media.
-Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/
-
-sdns://AgMAAAAAAAAADlsyYTA3OmUzNDA6OjldoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuE2FsbC5kbnMubXVsbHZhZC5uZXQKL2Rucy1xdWVyeQ
-
-
-## mullvad-base-doh
-
-Mullvad base filtering resolver. - Deprecated, will be shot down on 11/02/2026
-Available through servers in multiple locations around the world.
-No logging, DNSSEC-capable. Blocks ads, trackers and malware.
-Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/
-
-sdns://AgMAAAAAAAAACzE5NC4yNDIuMi40oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFGJhc2UuZG5zLm11bGx2YWQubmV0Ci9kbnMtcXVlcnk
-
-
-## mullvad-base-doh-ipv6
-
-Mullvad base filtering resolver. - Deprecated, will be shot down on 11/02/2026
-Available through servers in multiple locations around the world.
-IPv6 endpoint. No logging, DNSSEC-capable. Blocks ads, trackers and malware.
-Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/
-
-sdns://AgMAAAAAAAAADlsyYTA3OmUzNDA6OjRdoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFGJhc2UuZG5zLm11bGx2YWQubmV0Ci9kbnMtcXVlcnk
-
-
-## mullvad-doh
-
-Mullvad non-filtering public resolver. - Deprecated, will be shot down on 11/02/2026
-Available through servers in multiple locations around the world.
-No logging, DNSSEC-capable.
-Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/
-
-sdns://AgcAAAAAAAAACzE5NC4yNDIuMi4yoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuD2Rucy5tdWxsdmFkLm5ldAovZG5zLXF1ZXJ5
-
-
-## mullvad-doh-ipv6
-
-Mullvad non-filtering public resolver. - Deprecated, will be shot down on 11/02/2026
-Available through servers in multiple locations around the world.
-IPv6 endpoint. No logging, DNSSEC-capable.
-Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/
-
-sdns://AgcAAAAAAAAADlsyYTA3OmUzNDA6OjJdoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuD2Rucy5tdWxsdmFkLm5ldAovZG5zLXF1ZXJ5
-
-
-## mullvad-extend-doh
-
-Mullvad extended filtering resolver. - Deprecated, will be shot down on 11/02/2026
-Available through servers in multiple locations around the world.
-No logging, DNSSEC-capable. Blocks ads, trackers, malware and social media.
-Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/
-
-sdns://AgMAAAAAAAAACzE5NC4yNDIuMi41oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuGGV4dGVuZGVkLmRucy5tdWxsdmFkLm5ldAovZG5zLXF1ZXJ5
-
-
-## mullvad-extend-doh-ipv6
-
-Mullvad extended filtering resolver. - Deprecated, will be shot down on 11/02/2026
-Available through servers in multiple locations around the world.
-IPv6 endpoint. No logging, DNSSEC-capable. Blocks ads, trackers, malware and social media.
-Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/
-
-sdns://AgMAAAAAAAAADlsyYTA3OmUzNDA6OjVdoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuGGV4dGVuZGVkLmRucy5tdWxsdmFkLm5ldAovZG5zLXF1ZXJ5
-
-
-## mullvad-family-doh
-
-Mullvad family filtering resolver. - Deprecated, will be shot down on 11/02/2026
-Available through servers in multiple locations around the world.
-No logging, DNSSEC-capable. Blocks ads, trackers, malware, adult content and gambling.
-Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/
-
-sdns://AgMAAAAAAAAACzE5NC4yNDIuMi42oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFmZhbWlseS5kbnMubXVsbHZhZC5uZXQKL2Rucy1xdWVyeQ
-
-
-## mullvad-family-doh-ipv6
-
-Mullvad family filtering resolver. - Deprecated, will be shot down on 11/02/2026
-Available through servers in multiple locations around the world.
-IPv6 endpoint. No logging, DNSSEC-capable. Blocks ads, trackers, malware, adult content and gambling.
-Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/
-
-sdns://AgMAAAAAAAAADlsyYTA3OmUzNDA6OjZdoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFmZhbWlseS5kbnMubXVsbHZhZC5uZXQKL2Rucy1xdWVyeQ
-
-
 ## nextdns
 
 NextDNS non-filtering private DNS resolver.
@@ -6369,22 +6173,6 @@ plan9-dns Mexico City resolver.
 helios.plan9-dns.com, operated by jlongua and hosted on Vultr in Mexico City, Mexico. No logs, no filtering, DNSSEC. Project page: https://jlongua.github.io/plan9-dns/
 
 sdns://AgcAAAAAAAAADjIxNi4yMzguODAuMjE5IJs0-sPjbn4rH-5IR6c3ZiLUziyHN4wuotRgRyPdP_YpFGhlbGlvcy5wbGFuOS1kbnMuY29tCi9kbnMtcXVlcnk
-
-
-## plan9dns-mx-doh-ipv6
-
-plan9-dns Mexico City resolver.
-IPv6 endpoint. helios.plan9-dns.com, operated by jlongua and hosted on Vultr in Mexico City, Mexico. No logs, no filtering, DNSSEC. Project page: https://jlongua.github.io/plan9-dns/
-
-sdns://AgcAAAAAAAAAKFsyMDAxOjE5ZjA6YjQwMDoxZDhjOjU0MDA6NGZmOmZlMTE6YjE1YV0gmzT6w-Nufisf7khHpzdmItTOLIc3jC6i1GBHI90_9ikUaGVsaW9zLnBsYW45LWRucy5jb20KL2Rucy1xdWVyeQ
-
-
-## plan9dns-mx-ipv6
-
-plan9-dns Mexico City resolver.
-IPv6 endpoint. helios.plan9-dns.com, operated by jlongua and hosted on Vultr in Mexico City, Mexico. No logs, no filtering, DNSSEC. Project page: https://jlongua.github.io/plan9-dns/
-
-sdns://AQcAAAAAAAAALVsyMDAxOjE5ZjA6YjQwMDoxZDhjOjU0MDA6NGZmOmZlMTE6YjE1YV06ODQ0MyAqY8K6Lfmu06P3KTtzTuwS0L8qHKj_38dyk7bcYKug2yQyLmRuc2NyeXB0LWNlcnQuaGVsaW9zLnBsYW45LWRucy5jb20
 
 
 ## plan9dns-nj
@@ -6721,24 +6509,6 @@ IPv6-only DEV1-S instance donated by Scaleway.com. DNSSEC, non-logged, uncensore
 Maintained by Frank Denis (@jedisct1) and hosted by Scaleway. Provider: https://www.scaleway.com/
 
 sdns://AQcAAAAAAAAAJVsyMDAxOmJjODo3MTA6NTgxODpkYzAwOmZmOmZlNWI6M2Y2M10g6AG4TqYGv7C6wM5DRFuxXrpksC-jxKoxrhBjageQMk0fMi5kbnNjcnlwdC1jZXJ0LmZyLmRuc2NyeXB0Lm9yZw
-
-
-## searx-se-ipv4
-
-searx.se Swedish resolver.
-IPv4 endpoint. No filtering, no logging.
-Operated by the searx.se project.
-
-sdns://AQcAAAAAAAAAEzE4NS4xOTUuMjM2LjE2OjU0NDMgL5FKFwxJ_35yPTqBA_GxELJMhgzr8RCbThTPXO_0OgEYMi5kbnNjcnlwdC1jZXJ0LnNlYXJ4LWNj
-
-
-## searx-se-ipv6
-
-searx.se Swedish resolver.
-IPv6 endpoint. No filtering, no logging.
-Operated by the searx.se project.
-
-sdns://AQcAAAAAAAAAGlsyYTA5OmIyODA6ZmUwMTplOjphXTo1NDQzIC-RShcMSf9-cj06gQPxsRCyTIYM6_EQm04Uz1zv9DoBGDIuZG5zY3J5cHQtY2VydC5zZWFyeC1jYw
 
 
 ## sfw.scaleway-fr

@@ -285,16 +285,6 @@ Operated by Hostux. https://dns.hostux.net/en/profiles.html
 sdns://AgEAAAAAAAAAJVsyMDAxOjRiOTg6ZGMyOjQxOjIxNjozZWZmOmZlMjU6ZDBmMF2gjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQHL2ZhbWlseQ
 
 
-## mullvad-family-doh
-
-Mullvad family filtering resolver. - Deprecated, will be shot down on 11/02/2026
-Available through servers in multiple locations around the world.
-No logging, DNSSEC-capable. Blocks ads, trackers, malware, adult content and gambling.
-Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/
-
-sdns://AgMAAAAAAAAACzE5NC4yNDIuMi42oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFmZhbWlseS5kbnMubXVsbHZhZC5uZXQKL2Rucy1xdWVyeQ
-
-
 ## sfw.scaleway-fr
 
 Scaleway family-safety resolver.
