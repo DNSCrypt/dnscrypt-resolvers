@@ -5801,6 +5801,24 @@ sdns://AgcAAAAAAAAAElsyMDAxOjkxMDo4MDA6OjEyXaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJ
 sdns://AgcAAAAAAAAAElsyMDAxOjkxMDo4MDA6OjQwXaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgpuczEuZmRuLmZyCi9kbnMtcXVlcnk
 
 
+## ffmuc.net
+
+An open (non-logging, non-filtering, non-censoring) DNSCrypt resolver operated by Freifunk Munich with nodes in DE and AT.
+https://ffmuc.net/
+
+sdns://AQcAAAAAAAAADzUuMS42Ni4yNTU6ODQ0MyAH0Hrxz9xdmXadPwJmkKcESWXCdCdseRyu9a7zuQxG-hkyLmRuc2NyeXB0LWNlcnQuZmZtdWMubmV0
+sdns://AQcAAAAAAAAAEzE4NS4xNTAuOTkuMjU1Ojg0NDMgB9B68c_cXZl2nT8CZpCnBEllwnQnbHkcrvWu87kMRvoZMi5kbnNjcnlwdC1jZXJ0LmZmbXVjLm5ldA
+
+
+## ffmuc.net-v6
+
+An open (non-logging, non-filtering, non-censoring) DNSCrypt resolver operated by Freifunk Munich with nodes in DE and AT. IPv6 endpoint.
+https://ffmuc.net/
+
+sdns://AQcAAAAAAAAAGlsyMDAxOjY3ODplNjg6ZjAwMDo6XTo4NDQzIAfQevHP3F2Zdp0_AmaQpwRJZcJ0J2x5HK71rvO5DEb6GTIuZG5zY3J5cHQtY2VydC5mZm11Yy5uZXQ
+sdns://AQcAAAAAAAAAGlsyMDAxOjY3ODplZDA6ZjAwMDo6XTo4NDQzIAfQevHP3F2Zdp0_AmaQpwRJZcJ0J2x5HK71rvO5DEb6GTIuZG5zY3J5cHQtY2VydC5mZm11Yy5uZXQ
+
+
 ## google
 
 Google Public DNS resolver.
